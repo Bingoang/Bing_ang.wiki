@@ -1,1 +1,1 @@
-Welcome to the Bing_ang wiki!
+[git使用规范](https://github.com/Bingoang/Bing_ang/wiki/git%E8%A7%84%E8%8C%83)
